@@ -1,5 +1,5 @@
 ### Posts
-[posts →](https://lhk9311.tistory.com)
+[more →](https://lhk9311.tistory.com)
 
 ### Contributions
 
