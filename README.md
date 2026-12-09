@@ -1,16 +1,14 @@
-## Hi there 👋
+### Latest Blog Posts
 
-<!--
-**lhk9311/lhk9311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
-Here are some ideas to get you started:
+[more posts →](https://lhk9311.tistory.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lhk9311/lhk9311/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lhk9311/lhk9311/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/lhk9311/lhk9311/output/github-snake.svg" />
+</picture>
